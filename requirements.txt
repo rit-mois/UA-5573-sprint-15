@@ -1,0 +1,7 @@
+psutil
+pyspark
+pytest
+yapf
+matplotlib
+pandas
+plotly
